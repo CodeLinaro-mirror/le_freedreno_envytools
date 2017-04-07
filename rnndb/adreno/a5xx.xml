@@ -1909,8 +1909,10 @@ bit 7 for RECTLIST (clear) when z32s8 (used for clear of depth32?  not set
 	</reg32>
 	<reg32 offset="0xe7b6" name="HLSQ_CS_NDRANGE_6"/>
 	<reg32 offset="0xe7b7" name="HLSQ_CS_CNTL_0">
-		<bitfield name="WGIDCONSTID" low="0" high="11" type="a3xx_regid"/>
-		<bitfield name="KERNELDIMCONSTID" low="12" high="23" type="a3xx_regid"/>
+		<bitfield name="WGIDCONSTID" low="0" high="7" type="a3xx_regid"/>
+		<!-- possibly one of these is KERNELDIMCONSTID? -->
+		<bitfield name="UNK0" low="8" high="15" type="a3xx_regid"/>
+		<bitfield name="UNK1" low="16" high="23" type="a3xx_regid"/>
 		<bitfield name="LOCALIDREGID" low="24" high="31" type="a3xx_regid"/>
 	</reg32>
 	<reg32 offset="0xe7b8" name="HLSQ_CS_CNTL_1"/>
